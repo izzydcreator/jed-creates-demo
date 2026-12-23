@@ -12,3 +12,6 @@ No build step or package installation is required. Publish the repository root a
 
 ## Demo content
 The service names and prices are illustrative placeholders and should be confirmed or replaced before launch. Opening hours are also placeholders. The WhatsApp order links and Instagram profile link use the details supplied for this demo.
+
+## Visual references
+The visual-reference section uses externally hosted photographs from `images.unsplash.com`, attributed to their respective Unsplash photo pages. They are mood references only and are not represented as Jed Creates client work. Replace or supplement them with approved original portfolio photography before a commercial launch.
